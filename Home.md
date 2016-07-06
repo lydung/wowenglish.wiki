@@ -6,7 +6,7 @@ Gần gũi và thân quen đến thế, vậy bạn đã bao giờ tự hỏi nh
 
 Lưu ý trước khi học từ vựng:
 
-– Với những từ vựng bạn đã biết về chúng khi [học tiếng ANh](http://wowenglish.edu.vn/) trước đó, bạn có thể đọc một lần rồi chuyển sang các từ khác. Với những từ bạn chưa biết, bạn nên đọc to, rõ ràng, chính xác nhiều lần.
+– Với những từ vựng bạn đã biết về chúng khi [học tiếng Anh](http://wowenglish.edu.vn/) trước đó, bạn có thể đọc một lần rồi chuyển sang các từ khác. Với những từ bạn chưa biết, bạn nên đọc to, rõ ràng, chính xác nhiều lần.
 
 – Hình ảnh trên chưa có phần phiên âm. Sau khi in hình ảnh ra giấy, bạn có thể sử dụng từ điển để tra phiên âm từng từ, sau đó dùng bút đỏ ghi phiên âm vào dưới từ vựng. Việc bạn phải tự tra phiên âm và tự ghi vào giấy cũng tạo điều kiện bạn tiếp xúc với từ vựng đó nhiều hơn, giúp bạn nhớ lâu hơn.
 
